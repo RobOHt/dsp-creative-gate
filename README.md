@@ -16,7 +16,7 @@ This prototype draws a clean boundary between deterministic pixel code and visio
 
 ## What the site does
 
-- **Gate & Pixel X-Ray.** Upload any PNG, JPG, GIF, or WebP creative (or inspect nine built-in Amazon DSP fixtures, starting with the exact `test-dsp-banner-300x250.png` reproduction). Runs five deterministic checks on the raw RGBA pixel buffer in under 15 ms:
+- **Gate & Pixel X-Ray.** Upload any PNG, JPG, GIF, or WebP creative (or inspect nine built-in Amazon DSP fixtures, starting with the exact `test-dsp-banner-300x250.png` reproduction). Runs five deterministic checks on the raw RGBA pixel buffer in milliseconds:
   1. **Perimeter 1px border & white-background scan** across all four outer edges (top, right, bottom, left) with WCAG contrast against `#FFFFFF`.
   2. **Amazon DSP slot dimensions & locale static KB limits** (40 KB for US/CA/UK/DE, 50 KB for FR/IT/ES/JP, including `@2x` retina sizes).
   3. **Opaque canvas / alpha transparency check** (flags `alpha < 250` pixels prohibited on standard display).

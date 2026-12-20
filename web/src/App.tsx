@@ -298,7 +298,7 @@ export const App: React.FC = () => {
                 <p>
                   Built after testing Gigi's live Ad Policy Checker on a borderless pure-white 300x250 creative (0 of
                   1,096 non-white edge pixels) and watching Vision pass Background &amp; Border. Drop any PNG, JPG, or
-                  GIF below to inspect every perimeter pixel in under 15 ms.
+                  GIF below to inspect every perimeter pixel locally in milliseconds.
                 </p>
               </div>
               <div style={{ display: "flex", gap: 8, alignItems: "center" }}>
